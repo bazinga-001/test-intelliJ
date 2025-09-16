@@ -15,12 +15,16 @@
 
 logging:
   level:
-    ROOT: DEBUG
-    tech.jhipster: DEBUG
-    org.hibernate.SQL: DEBUG
-    com.github.kuriko1103: DEBUG
+    ROOT: debug
+    tech.jhipster: debug
+    org.hibernate.SQL: debug
+    com.github.kuriko1103: debug
+
+
 
 spring:
+  main:
+    banner-mode: "off"
   devtools:
     restart:
       enabled: true
